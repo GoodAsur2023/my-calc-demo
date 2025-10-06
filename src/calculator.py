@@ -2,6 +2,8 @@
 Calculator Module - Basic arithmetic operations
 Students will extend this with more functions
 """
+import math
+
 
 def add(a, b):
     """Add two numbers together"""
@@ -34,6 +36,27 @@ def divide(a, b):
     return result
 
 # TODO: Students will add multiply, divide, power, sqrt functions
+def power(a, b):
+    """Raise a to the power of b with input validation and logging."""
+    if not isinstance(a, (int, float)) or not isinstance(b, (int, float)):
+        raise TypeError("Power function requires numeric inputs")
+    
+    print(f"Calculating {a} ^ {b}")
+    result = a ** b
+    print(f"Result: {result}")
+    return result
+
+def sqrt(a):
+    """Compute the square root of a number with input validation and logging."""
+    if not isinstance(a, (int, float)):
+        raise TypeError("Square root requires a numeric input")
+    if a < 0:
+        raise ValueError(f"Cannot compute sqrt of negative number {a}")
+    
+    print(f"Calculating √{a}")
+    result = math.sqrt(a)
+    print(f"Result: {result}")
+    return result
 
 if __name__ == "__main__":
     print("🧮 Calculator Module")

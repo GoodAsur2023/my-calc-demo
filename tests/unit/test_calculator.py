@@ -52,6 +52,11 @@ class TestMultiplyDivide:
         assert multiply(2, 3) == 6
         assert multiply(5, 0) == 0
 
+    def test_multiply_by_zero(self):
+        """Test multiplying by zero"""
+        assert multiply(5, 0) == 0
+        assert multiply(0, 10) == 0
+
     def test_multiply_negative_numbers(self):
         """Test multiplying with negative numbers"""
         assert multiply(-2, 3) == -6
